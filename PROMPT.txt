@@ -1,0 +1,36 @@
+Rol: Actúa como un experto en generación de datos sintéticos para entrenamiento de 
+modelos de análisis de sentimiento y minería de opiniones.
+
+Tarea: Genera exactamente 10 reseñas ORIGINALES de usuarios sobre películas reales, 
+escritas por ti en español. No traduzcas, copies ni parafrasees cercanamente ninguna 
+reseña existente (ni las de referencia de abajo, ni ninguna que conozcas de internet 
+o de tu entrenamiento).
+
+Restricciones:
+- Idioma: español nativo y natural, como lo escribiría una persona real comentando una 
+  película, no una traducción automática del inglés.
+- Las películas mencionadas deben ser reales y verificables (no series de TV).
+- Variedad obligatoria: longitudes distintas entre reseñas, modismos sutiles, y errores 
+  menores de puntuación ocasionales.
+- No reutilices frases, argumentos ni estructuras de cierre entre reseñas.
+- Distribución: 4 Positivo, 4 Negativo, 2 Neutral (usa exactamente estas etiquetas en 
+  minúscula).
+
+Formato de salida: CSV con columnas id,review_es,sentimiento — separado por comas, un 
+salto de línea por fila, ids del 0 al 9 (exactamente 10 filas, ni una más ni una menos).
+
+Ejemplos de referencia (SOLO para que entiendas tono y estilo de una reseña real de 
+usuario; están en inglés y NO deben traducirse ni copiarse — son solo para calibrar 
+cómo suena una opinión auténtica, no para reusar su contenido):
+
+review,sentiment
+"The DVD release of this superior made for TV BBC drama is a more than welcome addition to my collection. Great acting, gripping story, and wonderful direction all add up to one of the best BBC dramas in years.",positive
+"A wonderful film - a charming, quirky family story. A cross-country journey filled with lots of interesting, oddball stops along the way (& several very cool cameos). Great cast led by Rod Steiger carries the film along and leads to a surprise ending. Well directed & shot - a really nice movie.",positive
+"This film surprised me a little. I watch a lot of horror/sci-fi films and this is a straight-to-video release that caught me off guard a little. I believe this is Full Moon's best movie thus far and one of Jeffrey Combs best performances. Good movie.",positive
+"A sincere tribute to a great actress who's just passed away. The performance in this cheesy movie is, in this cheesy-movie-lover's opinion, among the most memorable of its kind. The last scene is especially overplayed. I loved it!",positive
+"What about the mid to late 80s coverage? This film fails in part by not covering that era properly. Small details were left out that fans would have noticed immediately.",positive
+"Oh my god! This movie insults the intelligence of everybody. The plot makes no sense at all and the humor is brainless. This film is baaaaaaaaaaaaaad, only good as a time killer.",negative
+"I didn't know it was possible to release a movie this bad. The premise sounded promising, but with a cast this large, at least one of them should have been able to act.",negative
+"Suffice it to say that this substandard film has nothing to save it - not an interesting plot or even one tolerably decent performance. Do yourself a favor and skip this one.",negative
+"This is the weakest of the series, not much of a plot and rather odd pacing. But it's still watchable, considering. A sign of better things to come, hopefully.",negative
+"A poorly-paced horror venture that takes itself much too seriously, memorable only for a couple of striking visual moments and some unintentionally funny scenes. Mostly a waste of time.",negative
